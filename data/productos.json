@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14 18:46",
+ "actualizado": "2026-12-14 18:47",
  "sitio": {
   "titulo": "Cubiertas y llantas usadas",
   "bajada": "revisadas y con precio",
@@ -2000,7 +2000,7 @@
    "titulo": "Fiat Cronos",
    "subtitulo": "185/60 R15",
    "rodado": 15,
-   "cantidad": 2,
+   "cantidad": 1,
    "cantidad_txt": "Par",
    "estado": null,
    "vida": null,
@@ -2036,7 +2036,7 @@
     "98"
    ],
    "texto": "fiat cronos 185/60 r15 fiat cronos, argo cubiertas bridgestone ecopia ep150 llanta fiat de aleación 4x98 llanta original",
-   "wa": "Hola, quería consultar por las 2 ruedas del Fiat Cronos (185/60 R15) que vi en el catálogo (cód. A011).\nhttps://cubiertasmdz.github.io/p/A011/",
+   "wa": "Hola, quería consultar por la rueda del Fiat Cronos (185/60 R15) que vi en el catálogo (cód. A011).\nhttps://cubiertasmdz.github.io/p/A011/",
    "url": "https://cubiertasmdz.github.io/p/A011/",
    "marcas_llanta": [
     "Fiat"
@@ -2436,67 +2436,6 @@
    "auto": "Nissan Tiida",
    "titulo_auto": "Nissan Tiida",
    "subtitulo_auto": "Solo llantas · 4x100 · R15",
-   "ingreso": "2026-10-26"
-  },
-  {
-   "id": "A013",
-   "tipo": "auto",
-   "titulo": "3 llantas Fiat Cronos R15 + 1 Pirelli",
-   "subtitulo": "185/60 R15",
-   "rodado": 15,
-   "cantidad": 3,
-   "cantidad_txt": "3 llantas + 1 cubierta",
-   "estado": null,
-   "vida": null,
-   "segmentos": null,
-   "etiquetas": [
-    "Cubiertas Pirelli Cinturato P1",
-    "Llanta Fiat de aleación",
-    "4x98",
-    "Llanta original"
-   ],
-   "sirve": "Fiat Cronos, Argo",
-   "detalle": "3 llantas originales Fiat de aleación rodado 15 (del Fiat Cronos). Se venden con 1 cubierta Pirelli Cinturato P1 185/60 R15; las otras 2 llantas van sin cubierta. Consultá por tu auto.",
-   "precio_unidad": null,
-   "precios_extra": [],
-   "fotos": [
-    "fotos/a013-1.jpg",
-    "fotos/a013-2.jpg",
-    "fotos/a013-3.jpg"
-   ],
-   "miniaturas": [
-    "fotos/m/a013-1.jpg",
-    "fotos/m/a013-2.jpg",
-    "fotos/m/a013-3.jpg"
-   ],
-   "claves": [
-    "1856015",
-    "498",
-    "15498"
-   ],
-   "nums": [
-    "15",
-    "185",
-    "4",
-    "60",
-    "98"
-   ],
-   "texto": "3 llantas fiat cronos r15 + 1 pirelli 185/60 r15 fiat cronos, argo cubiertas pirelli cinturato p1 llanta fiat de aleación 4x98 llanta original",
-   "wa": "Hola, quería consultar por las 3 llantas Fiat Cronos R15 con 1 cubierta Pirelli Cinturato P1 185/60 R15 que vi en el catálogo (cód. A013).\nhttps://cubiertasmdz.github.io/p/A013/",
-   "url": "https://cubiertasmdz.github.io/p/A013/",
-   "marcas_llanta": [
-    "Fiat"
-   ],
-   "marcas_cubierta": [
-    "Pirelli"
-   ],
-   "medida_cubierta": "185/60 R15",
-   "medidas_cubierta": [
-    "185/60 R15"
-   ],
-   "auto": "Fiat Cronos",
-   "titulo_llanta": "3 llantas Fiat Cronos R15 + 1 Pirelli",
-   "subtitulo_llanta": "4x98 · R15 · con cubierta Pirelli 185/60 R15 · del Fiat Cronos",
    "ingreso": "2026-10-26"
   },
   {
