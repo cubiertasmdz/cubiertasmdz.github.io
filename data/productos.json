@@ -121,6 +121,63 @@
    "ingreso": "2026-12-20"
   },
   {
+   "id": "L245",
+   "tipo": "llanta",
+   "titulo": "Llanta Chevrolet R16",
+   "subtitulo": "4x100 · R16",
+   "rodado": 16,
+   "cantidad": 4,
+   "cantidad_txt": "Juego de 4",
+   "estado": null,
+   "vida": null,
+   "segmentos": null,
+   "etiquetas": [
+    "Original",
+    "Aleación",
+    "Rayones leves",
+    "Se venden sin cubierta"
+   ],
+   "sirve": "Chevrolet Sonic, Onix, Prisma, Cobalt, Spin",
+   "detalle": "Juego de 4 llantas originales Chevrolet de aleación rodado 16 (Chevrolet Sonic), puestas en el auto. Tienen rayones leves en el borde. Se venden solo las llantas: las cubiertas que se ven en las fotos no se incluyen. Consultá por tu auto.",
+   "precio_unidad": null,
+   "precios_extra": [],
+   "fotos": [
+    "fotos/l245-1.jpg",
+    "fotos/l245-2.jpg",
+    "fotos/l245-3.jpg",
+    "fotos/l245-4.jpg"
+   ],
+   "miniaturas": [
+    "fotos/m/l245-1.jpg",
+    "fotos/m/l245-2.jpg",
+    "fotos/m/l245-3.jpg",
+    "fotos/m/l245-4.jpg"
+   ],
+   "claves": [
+    "16",
+    "4100",
+    "164100"
+   ],
+   "nums": [
+    "100",
+    "16",
+    "4"
+   ],
+   "texto": "llanta chevrolet r16 4x100 · r16 chevrolet sonic, onix, prisma, cobalt, spin original aleación rayones leves se venden sin cubierta",
+   "wa": "Hola, quería consultar por las 4 llantas Chevrolet R16 4x100 que vi en el catálogo (cód. L245).\nhttps://cubiertasmdz.github.io/p/L245/",
+   "url": "https://cubiertasmdz.github.io/p/L245/",
+   "marcas_llanta": [
+    "Chevrolet"
+   ],
+   "marcas_cubierta": [],
+   "medida_cubierta": null,
+   "medidas_cubierta": [],
+   "auto": "Chevrolet Sonic",
+   "titulo_auto": "Chevrolet Sonic",
+   "subtitulo_auto": "Solo llantas · 4x100 · R16",
+   "ingreso": "2026-12-20"
+  },
+  {
    "id": "A024",
    "tipo": "auto",
    "titulo": "Volkswagen Amarok",
