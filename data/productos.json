@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14 18:47",
+ "actualizado": "2026-12-20 12:12",
  "sitio": {
   "titulo": "Cubiertas y llantas usadas",
   "bajada": "revisadas y con precio",
@@ -3247,60 +3247,6 @@
    "auto": "Chery Tiggo",
    "titulo_auto": "Chery Tiggo",
    "subtitulo_auto": "Solo llantas · 5x114.3 · R16",
-   "ingreso": "2026-10-21"
-  },
-  {
-   "id": "L223",
-   "tipo": "llanta",
-   "titulo": "Llantas R14 de Corsa Estrella",
-   "subtitulo": "4x100 · R14",
-   "rodado": 14,
-   "cantidad": 4,
-   "cantidad_txt": "Juego de 4",
-   "estado": null,
-   "vida": null,
-   "segmentos": null,
-   "etiquetas": [
-    "Original",
-    "Aleación",
-    "Se venden sin cubierta"
-   ],
-   "sirve": "Chevrolet Corsa, Classic, Celta, Agile",
-   "detalle": "Juego de 4 llantas de aleación rodado 14 de 4 agujeros, de un Chevrolet Corsa Estrella. Se venden solo las llantas: las cubiertas que se ven en las fotos no se incluyen. Consultá por tu auto.",
-   "precio_unidad": null,
-   "precios_extra": [],
-   "fotos": [
-    "fotos/l223-1.jpg",
-    "fotos/l223-2.jpg",
-    "fotos/l223-3.jpg"
-   ],
-   "miniaturas": [
-    "fotos/m/l223-1.jpg",
-    "fotos/m/l223-2.jpg",
-    "fotos/m/l223-3.jpg"
-   ],
-   "claves": [
-    "14",
-    "4100",
-    "144100"
-   ],
-   "nums": [
-    "100",
-    "14",
-    "4"
-   ],
-   "texto": "llantas r14 de corsa estrella 4x100 · r14 chevrolet corsa, classic, celta, agile original aleación se venden sin cubierta",
-   "wa": "Hola, quería consultar por las 4 llantas Chevrolet R14 4x100 que vi en el catálogo (cód. L223).\nhttps://cubiertasmdz.github.io/p/L223/",
-   "url": "https://cubiertasmdz.github.io/p/L223/",
-   "marcas_llanta": [
-    "Chevrolet"
-   ],
-   "marcas_cubierta": [],
-   "medida_cubierta": null,
-   "medidas_cubierta": [],
-   "auto": "Chevrolet Corsa Estrella",
-   "titulo_auto": "Chevrolet Corsa Estrella",
-   "subtitulo_auto": "Solo llantas · 4x100 · R14",
    "ingreso": "2026-10-21"
   },
   {
@@ -6602,55 +6548,6 @@
    "texto": "llanta ford r15 4x108 · r15 ford fiesta, ka, ecosport, focus (1ª gen) original aleación",
    "wa": "Hola, quería consultar por las 2 llantas Ford R15 4x108 que vi en el catálogo (cód. L076).\nhttps://cubiertasmdz.github.io/p/L076/",
    "url": "https://cubiertasmdz.github.io/p/L076/",
-   "marcas_llanta": [
-    "Ford"
-   ],
-   "marcas_cubierta": [],
-   "medida_cubierta": null,
-   "medidas_cubierta": [],
-   "auto": null,
-   "ingreso": "2026-10-19"
-  },
-  {
-   "id": "L077",
-   "tipo": "llanta",
-   "titulo": "Llanta Ford R16",
-   "subtitulo": "4x108 · R16",
-   "rodado": 16,
-   "cantidad": 2,
-   "cantidad_txt": "Par",
-   "estado": null,
-   "vida": null,
-   "segmentos": null,
-   "etiquetas": [
-    "Original",
-    "Aleación"
-   ],
-   "sirve": "Ford Fiesta, Ka, EcoSport, Focus (1ª gen)",
-   "detalle": "Llantas originales Ford de aleación rodado 16 de 4 agujeros. Se venden sin cubierta. Consultá por tu auto.",
-   "precio_unidad": null,
-   "precios_extra": [],
-   "fotos": [
-    "fotos/l077-1.jpg",
-    "fotos/l077-2.jpg"
-   ],
-   "miniaturas": [
-    "fotos/m/l077-1.jpg",
-    "fotos/m/l077-2.jpg"
-   ],
-   "claves": [
-    "16",
-    "4108",
-    "164108"
-   ],
-   "nums": [
-    "108",
-    "16",
-    "4"
-   ],
-   "texto": "llanta ford r16 4x108 · r16 ford fiesta, ka, ecosport, focus (1ª gen) original aleación",
-   "wa": "Hola, quería consultar por las 2 llantas Ford R16 4x108 que vi en el catálogo (cód. L077).\nhttps://cubiertasmdz.github.io/p/L077/",
-   "url": "https://cubiertasmdz.github.io/p/L077/",
    "marcas_llanta": [
     "Ford"
    ],

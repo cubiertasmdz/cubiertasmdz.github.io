@@ -37,9 +37,25 @@ def leer(proy, pagina, campo_id):
     return filas
 
 
+OTROS = "Otros (motores, puertas, repuestos)"
+
+
+def leer_otros():
+    """Ventas que no están en ninguna página (motores, puertas, repuestos): privado/ventas_otros.json. Comisión a definir."""
+    f = CUB / "privado" / "ventas_otros.json"
+    filas = []
+    for m in (json.loads(f.read_text()) if f.exists() else []):
+        com, monto = m.get("comision"), m.get("monto") or 0
+        filas.append({"fecha": m["fecha"][:10], "pagina": OTROS, "codigo": "", "que": m["que"], "cantidad": m.get("cantidad"),
+                      "monto": monto, "cliente": m.get("cliente"), "vendedor": m.get("vendedor") or "", "comision_pct": com,
+                      "ganancia": round(monto * com) if com is not None else None,
+                      "a_pagar": round(monto * (1 - com)) if com is not None else None, "nota": m.get("nota")})
+    return filas
+
+
 def main():
     filtro = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] not in ("todo", "todas") else ""
-    ventas = leer(CUB, "Cubiertas y llantas", "id") + leer(AUTO, "Autopartes", "codigo")
+    ventas = leer(CUB, "Cubiertas y llantas", "id") + leer(AUTO, "Autopartes", "codigo") + leer_otros()
     ventas = sorted((v for v in ventas if v["fecha"].startswith(filtro)), key=lambda v: (v["fecha"], v["pagina"]))
     wb = Workbook()
 
@@ -66,7 +82,7 @@ def main():
         return [len(vs), sum(v["cantidad"] or 0 for v in vs), sum(v["monto"] for v in vs), sum(g) if g else None,
                 sum(v["a_pagar"] for v in vs if v["a_pagar"] is not None) or None]
     filas = [["TOTAL", *tot(ventas)]]
-    for pag in ("Cubiertas y llantas", "Autopartes"):
+    for pag in ("Cubiertas y llantas", "Autopartes", OTROS):
         filas.append([pag, *tot([v for v in ventas if v["pagina"] == pag])])
     filas.append([])
     for mes in sorted({v["fecha"][:7] for v in ventas}):
