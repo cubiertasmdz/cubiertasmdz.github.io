@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 12:21",
+ "actualizado": "2026-12-24 18:54",
  "sitio": {
   "titulo": "Cubiertas y llantas usadas",
   "bajada": "revisadas y con precio",
@@ -2335,62 +2335,6 @@
    "auto": "Chevrolet Astra",
    "titulo_llanta": "Llanta Chevrolet R16",
    "subtitulo_llanta": "R16 · con cubierta Bridgestone 205/55 R16 · del Chevrolet Astra",
-   "ingreso": "2026-10-26"
-  },
-  {
-   "id": "L227",
-   "tipo": "llanta",
-   "titulo": "Llanta Chevrolet R14",
-   "subtitulo": "4x100 · R14",
-   "rodado": 14,
-   "cantidad": 4,
-   "cantidad_txt": "Juego de 4",
-   "estado": null,
-   "vida": null,
-   "segmentos": null,
-   "etiquetas": [
-    "Original",
-    "Aleación",
-    "Se venden sin cubierta"
-   ],
-   "sirve": "Chevrolet Corsa, Classic, Celta, Agile",
-   "detalle": "Juego de 4 llantas originales Chevrolet de aleación rodado 14 de 4 agujeros, de un Chevrolet Corsa. Se venden solo las llantas: las cubiertas que se ven en las fotos no se incluyen. Consultá por tu auto.",
-   "precio_unidad": null,
-   "precios_extra": [],
-   "fotos": [
-    "fotos/l227-1.jpg",
-    "fotos/l227-2.jpg",
-    "fotos/l227-3.jpg",
-    "fotos/l227-4.jpg"
-   ],
-   "miniaturas": [
-    "fotos/m/l227-1.jpg",
-    "fotos/m/l227-2.jpg",
-    "fotos/m/l227-3.jpg",
-    "fotos/m/l227-4.jpg"
-   ],
-   "claves": [
-    "14",
-    "4100",
-    "144100"
-   ],
-   "nums": [
-    "100",
-    "14",
-    "4"
-   ],
-   "texto": "llanta chevrolet r14 4x100 · r14 chevrolet corsa, classic, celta, agile original aleación se venden sin cubierta",
-   "wa": "Hola, quería consultar por las 4 llantas Chevrolet R14 4x100 que vi en el catálogo (cód. L227).\nhttps://cubiertasmdz.github.io/p/L227/",
-   "url": "https://cubiertasmdz.github.io/p/L227/",
-   "marcas_llanta": [
-    "Chevrolet"
-   ],
-   "marcas_cubierta": [],
-   "medida_cubierta": null,
-   "medidas_cubierta": [],
-   "auto": "Chevrolet Corsa",
-   "titulo_auto": "Chevrolet Corsa",
-   "subtitulo_auto": "Solo llantas · 4x100 · R14",
    "ingreso": "2026-10-26"
   },
   {
@@ -5581,8 +5525,8 @@
    "titulo": "Llanta Peugeot R15",
    "subtitulo": "4x108 · R15",
    "rodado": 15,
-   "cantidad": 6,
-   "cantidad_txt": "6 unidades",
+   "cantidad": 2,
+   "cantidad_txt": "Par",
    "estado": null,
    "vida": null,
    "segmentos": null,
@@ -5613,7 +5557,7 @@
     "4"
    ],
    "texto": "llanta peugeot r15 4x108 · r15 peugeot 206, 207, 208, 2008, 307, 308, 408 original aleación",
-   "wa": "Hola, quería consultar por las 6 llantas Peugeot R15 4x108 que vi en el catálogo (cód. L051).\nhttps://cubiertasmdz.github.io/p/L051/",
+   "wa": "Hola, quería consultar por las 2 llantas Peugeot R15 4x108 que vi en el catálogo (cód. L051).\nhttps://cubiertasmdz.github.io/p/L051/",
    "url": "https://cubiertasmdz.github.io/p/L051/",
    "marcas_llanta": [
     "Peugeot"
